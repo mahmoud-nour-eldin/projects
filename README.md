@@ -28,7 +28,3 @@ The primary goal of this project was to explore and analyze survey data related 
 
 
 
-
-## **How to View the Report**
-1.  Download the `[your_file_name].pbix` file from this repository.
-2.  Open the file using Power BI Desktop to view and interact with the full dashboard.
